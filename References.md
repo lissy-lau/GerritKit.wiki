@@ -1,4 +1,7 @@
+Python 2.7
 * Python Data Model https://docs.python.org/2/reference/datamodel.html
+
+TK for Python
 * Tkinter Book http://effbot.org/tkinterbook/
 * TTK Style https://www.programcreek.com/python/example/81907/ttk.Style
 
