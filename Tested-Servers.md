@@ -11,7 +11,7 @@
 [Qt](https://codereview.qt-project.org)
 * Version 3.0.2
 * REST (Tested)
-* SSH
+* SSH (Tested)
 
 [Gerrit](https://gerrit-review.googlesource.com)
 * Version 3.0.2
