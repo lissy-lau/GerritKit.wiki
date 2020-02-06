@@ -10,6 +10,14 @@ From main menu: Configuration->Servers...
 
 ![](https://raw.githubusercontent.com/lissy-lau/GerritKit/master/Document/Screenshot/Server.png)
 
+For SSH server, authentication type is set to None
+
+For REST server, following authentication types are available and HTTP password in gerrit server settings is used:
+
+* HTTP Basic: Qt, WikiMedia
+* HTTP Digest: OpenDev
+* HTTP Cookie: Google servers such as Gerrit and Chromium
+
 ### Import Server Configurations
 
 From main menu: Configuration->Import from...
