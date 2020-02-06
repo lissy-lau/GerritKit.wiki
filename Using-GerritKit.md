@@ -18,6 +18,8 @@ For REST server, following authentication types are available and HTTP password 
 * HTTP Digest: OpenDev
 * HTTP Cookie: Google servers such as Gerrit and Chromium
 
+Click "Test Server" to test connection to gerrit server and obtain configurations such as server version and labels automatically
+
 ### Import Server Configurations
 
 From main menu: Configuration->Import from...
