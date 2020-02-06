@@ -1,14 +1,30 @@
 # GUI Mode
 
+![](https://raw.githubusercontent.com/lissy-lau/GerritKit/master/Document/Screenshot/Main.png)
+
 ## Configure Gerrit Server
 
 ### Add Gerrit Server Manually
 
+From main menu: Configuration->Servers...
+
+![](https://raw.githubusercontent.com/lissy-lau/GerritKit/master/Document/Screenshot/Server.png)
+
 ### Import Server Configurations
+
+From main menu: Configuration->Import from...
+
+Here is one sample configuration: [Sample/Sample_Config.xml](https://github.com/lissy-lau/GerritKit/blob/master/Sample/Sample_Config.xml)
 
 ## Customize Gerrit Query
 
 ### Add New Gerrit query
+
+From main menu: Query->New Query...
+
+Click "Configure" button in the query tab
+
+![](https://raw.githubusercontent.com/lissy-lau/GerritKit/master/Document/Screenshot/Query.png)
 
 ### Open Existing Query
 
