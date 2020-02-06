@@ -1,7 +1,25 @@
-## GUI Mode
+# GUI Mode
 
-## Console Mode
-### Command-line Usage
+## Configure Gerrit Server
+
+### Add Gerrit Server Manually
+
+### Import Server Configurations
+
+## Customize Gerrit Query
+
+### Add New Gerrit query
+
+### Open Existing Query
+
+From main menu: Query->Open Query...
+
+Here is one sample query: [Sample/Sample_Query.xml](https://github.com/lissy-lau/GerritKit/blob/master/Sample/Sample_Query.xml)
+
+# Console Mode
+
+### Command-Line Usage
+
 ```
 usage: GerritKit.py [-h] [--console] [--ssh | --rest] [--debug | --quiet]
                     [--owner <USER>] [--status <STATUS>] [--project <PROJECT>]
@@ -32,7 +50,9 @@ optional arguments:
                         query columns
   --output <FILE>       save to <FILE>
 ```
+
 ### Sample Command
+
 ```
 GerritKit.py --console --server="codereview.qt-project.org" --user="lissy" --password="" --status="open" --branch="dev" --output="test.csv"
 ```
